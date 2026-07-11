@@ -38,7 +38,7 @@ const year = new Date().getFullYear()
         </div>
         <div class="footer-column">
           <h4>Product</h4>
-          <a href="/app/index.html">Launch Studio</a>
+          <a href="/app/">Launch Studio</a>
           <router-link to="/services">Image Generation</router-link>
           <router-link to="/services">Video Studio</router-link>
           <router-link to="/services">Pricing</router-link>
