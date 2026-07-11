@@ -45,9 +45,7 @@ const year = new Date().getFullYear()
         </div>
         <div class="footer-column">
           <h4>Contact</h4>
-          <a href="mailto:hello@mptechsg.com">hello@mptechsg.com</a>
-          <a href="https://maps.google.com/maps?q=10%20Anson%20Road%20Singapore" target="_blank" rel="noopener noreferrer">10 Anson Road, Singapore</a>
-          <a href="tel:+6568172020">+65 6817 2020</a>
+          <a href="mailto:business@mptechsg.com">business@mptechsg.com</a>
         </div>
       </div>
       <div class="footer-bottom">

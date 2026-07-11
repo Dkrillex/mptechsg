@@ -14,7 +14,7 @@ const privacySections = [
   { h: '3. Data Storage & Security', p: 'Data is encrypted in transit and at rest. We are SOC 2 Type II aligned and GDPR compliant, and offer private deployment options for enterprise customers who require data isolation.' },
   { h: '4. Your Rights', p: 'You may access, export, correct, or delete your personal data at any time. To exercise these rights, contact us at privacy@mptechsg.com and we will respond within 30 days.' },
   { h: '5. Cookies', p: 'We use essential and analytics cookies to keep you signed in and understand product usage. You can control non-essential cookies through your browser settings.' },
-  { h: '6. Contact', p: 'Questions about this policy? Email privacy@mptechsg.com or write to us at 10 Anson Road, #12-05, Singapore 079903.' },
+  { h: '6. Contact', p: 'Questions about this policy? Email privacy@mptechsg.com or business@mptechsg.com.' },
 ]
 
 const termsSections = [

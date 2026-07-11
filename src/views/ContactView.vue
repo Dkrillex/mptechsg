@@ -97,21 +97,7 @@ const faqs = [
               <div class="contact-item-icon">📧</div>
               <div class="contact-item-text">
                 <strong>Email Us</strong>
-                <a href="mailto:hello@mptechsg.com">hello@mptechsg.com</a>
-              </div>
-            </div>
-            <div class="contact-item">
-              <div class="contact-item-icon">📞</div>
-              <div class="contact-item-text">
-                <strong>Call Us</strong>
-                <a href="tel:+6568172020">+65 6817 2020</a>
-              </div>
-            </div>
-            <div class="contact-item">
-              <div class="contact-item-icon">📍</div>
-              <div class="contact-item-text">
-                <strong>Visit Us</strong>
-                <span>10 Anson Road, #12-05<br>Singapore 079903</span>
+                <a href="mailto:business@mptechsg.com">business@mptechsg.com</a>
               </div>
             </div>
             <div class="contact-item">
@@ -212,29 +198,6 @@ const faqs = [
     </div>
   </section>
 
-  <!-- MAP / LOCATION -->
-  <section class="section-bg-alt">
-    <div class="container">
-      <div class="section-header" v-fade-up>
-        <span class="section-label">Our Location</span>
-        <h2 class="section-title">Based in Singapore</h2>
-        <p class="section-desc">Our headquarters in the heart of Singapore's business district — easily accessible by MRT (Tanjong Pagar station).</p>
-      </div>
-      <div class="map-embed" v-fade-up>
-        <iframe
-          title="MPTECHSG HQ — 10 Anson Road, Singapore"
-          src="https://maps.google.com/maps?q=10%20Anson%20Road%20International%20Plaza%20Singapore&t=&z=16&ie=UTF8&iwloc=&output=embed"
-          width="100%"
-          height="100%"
-          style="border: 0;"
-          loading="lazy"
-          referrerpolicy="no-referrer-when-downgrade"
-          allowfullscreen
-        ></iframe>
-      </div>
-    </div>
-  </section>
-
   <!-- FAQ -->
   <section class="section">
     <div class="container">
@@ -269,7 +232,7 @@ const faqs = [
       <div class="cta-section" v-fade-up>
         <h2>Prefer to Talk First?</h2>
         <p>Book a free 30-minute consultation with our solutions team — no strings attached.</p>
-        <a href="mailto:sales@mptechsg.com?subject=Booking%20a%20consultation%20with%20MPTECHSG&body=Hi%20MPTECHSG%20team%2C%20I%27d%20like%20to%20schedule%20a%2030-minute%20consultation." class="btn btn-primary">Schedule a Call</a>
+        <a href="mailto:business@mptechsg.com?subject=Booking%20a%20consultation%20with%20MPTECHSG&body=Hi%20MPTECHSG%20team%2C%20I%27d%20like%20to%20schedule%20a%2030-minute%20consultation." class="btn btn-primary">Schedule a Call</a>
       </div>
     </div>
   </section>
