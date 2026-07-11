@@ -22,7 +22,7 @@ mptechsg-website/
 │   ├── directives/            # v-fade-up / v-count-up 自定义指令
 │   ├── components/            # TheNavbar / TheFooter
 │   └── views/                 # Home / About / Services / Contact
-└── seart-clonde_副本/          # Gravitex AI 产品源码（React），构建后输出到 public/app
+└── aigc-mptech/                # MpTech AI 产品源码（React），构建后输出到 public/app
 ```
 
 官网（营销站）与产品（创作工作室）合并为**同一次部署**：官网负责品牌与转化，用户点击 **Get Started / Launch Studio** 后进入 `/app/` 直接开始创作。
@@ -40,14 +40,14 @@ npm run preview    # 预览构建产物
 ```
 
 ### 重新构建并嵌入产品
-产品源码位于 `seart-clonde_副本/`，需要以 `/app/` 作为基础路径构建，再复制到官网的 `public/app/`：
+产品源码位于 `aigc-mptech/`，需要以 `/app/` 作为基础路径构建，再复制到官网的 `public/app/`：
 
 ```bash
-cd seart-clonde_副本
+cd aigc-mptech
 npm install
 npx vite build --base=/app/
 cd ..
-rm -rf public/app && cp -R "seart-clonde_副本/dist" public/app
+rm -rf public/app && cp -R aigc-mptech/dist public/app
 ```
 
 之后访问：

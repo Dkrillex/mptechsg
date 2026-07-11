@@ -296,3 +296,20 @@ const plans = [
     </div>
   </section>
 </template>
+
+<style scoped>
+.pipeline-wrap {
+  max-width: 1000px;
+  margin: 0 auto;
+  overflow-x: auto;
+  padding: var(--space-sm) 0;
+  -webkit-overflow-scrolling: touch;
+}
+
+.pipeline-svg {
+  display: block;
+  width: 100%;
+  min-width: 760px;
+  height: auto;
+}
+</style>
