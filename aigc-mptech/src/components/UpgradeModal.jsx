@@ -26,7 +26,7 @@ export default function UpgradeModal({ onClose }) {
             <Crown size={24} className="text-white" />
           </div>
           <h2 className="text-lg font-semibold text-text-primary">Upgrade to Pro</h2>
-          <p className="text-sm text-text-muted mt-1">Unlock the full power of MpTech AI</p>
+          <p className="text-sm text-text-muted mt-1">Unlock the full power of MPTECH AI</p>
         </div>
 
         <div className="px-6 py-4">

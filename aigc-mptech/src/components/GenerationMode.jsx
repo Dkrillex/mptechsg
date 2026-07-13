@@ -1,8 +1,8 @@
 export default function GenerationMode({ mode, onModeChange }) {
   const modes = [
     { id: 'default', label: 'Default' },
-    { id: 'gravitex2.0', label: 'MpTech 2.0' },
-    { id: 'gravitex2.1', label: 'MpTech 2.1' },
+    { id: 'mptech2.0', label: 'MPTECH 2.0' },
+    { id: 'mptech2.1', label: 'MPTECH 2.1' },
   ];
 
   return (

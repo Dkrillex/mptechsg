@@ -231,7 +231,7 @@ const faqs = [
     <div class="container">
       <div class="cta-section" v-fade-up>
         <h2>Prefer to Talk First?</h2>
-        <p>Book a free 30-minute consultation with our solutions team — no strings attached.</p>
+        <p>Book a 30-minute consultation with our solutions team — no strings attached.</p>
         <a href="mailto:business@mptechsg.com?subject=Booking%20a%20consultation%20with%20MPTECHSG&body=Hi%20MPTECHSG%20team%2C%20I%27d%20like%20to%20schedule%20a%2030-minute%20consultation." class="btn btn-primary">Schedule a Call</a>
       </div>
     </div>

@@ -22,7 +22,7 @@ onUnmounted(() => {
 
 const features = [
   { icon: '🎨', title: 'AI Image Generation', text: 'Generate stunning images from text with 300K+ community models — Flux, SDXL, Nano Banana Pro and more, plus LoRA, ControlNet and full sampler control.' },
-  { icon: '🎬', title: 'AI Video Studio', text: 'Turn a prompt or first/last frame into cinematic video with Gravitex Ultra, Kling and Vidu — up to 4K, in seconds.' },
+  { icon: '🎬', title: 'AI Video Studio', text: 'Turn a prompt or first/last frame into cinematic video with MPTECH Ultra, Kling and Vidu — up to 4K, in seconds.' },
   { icon: '✨', title: 'AI Apps', text: 'One-click tools: face swap, background removal, upscaling, line-art coloring, old-photo restoration, style transfer and 12+ more.' },
   { icon: '🤖', title: 'AI Agent', text: 'A creative copilot that writes and refines prompts, recommends models and parameters, and answers your AIGC questions in real time.' },
   { icon: '🎭', title: 'AI Characters', text: 'Chat and roleplay with lifelike AI characters, or publish your own — a growing social layer on top of generation.' },
@@ -51,19 +51,18 @@ const steps = [
       <div class="hero-content" v-fade-up>
         <div class="hero-badge">
           <span class="dot"></span>
-          Meet Gravitex AI — now in open beta
+          Meet MPTECH AI — now in open beta
         </div>
         <h1>
           Create Anything with<br>
-          <span class="highlight">Gravitex AI</span><br>
-          by MPTECHSG
+          <span class="highlight">MPTECH AI</span>
         </h1>
         <p class="hero-desc">
-          Gravitex AI is our all-in-one creative studio — generate images, video, audio,
-          characters and more from a single workspace, powered by 300K+ models. No installs. Free to start.
+          MPTECH AI is our all-in-one creative studio — generate images, video, audio,
+          characters and more from a single workspace, powered by 300K+ models. No installs. Start in seconds.
         </p>
         <div class="hero-actions">
-          <a href="/app/" class="btn btn-accent">Launch Studio — Free →</a>
+          <a href="/app/" class="btn btn-accent">Launch Studio →</a>
           <router-link to="/services" class="btn btn-outline">Explore Features</router-link>
         </div>
       </div>
@@ -90,7 +89,7 @@ const steps = [
   <section class="section">
     <div class="container">
       <div class="section-header" v-fade-up>
-        <span class="section-label">Inside Gravitex AI</span>
+        <span class="section-label">Inside MPTECH AI</span>
         <h2 class="section-title">One Studio for Every Modality</h2>
         <p class="section-desc">
           Image, video, audio, agents and characters — a single all-in-one studio that takes you from idea to finished creation.
@@ -147,7 +146,7 @@ const steps = [
         <h2>Ready to Transform Your Content Strategy?</h2>
         <p>Join hundreds of forward-thinking companies already using MPTECHSG to scale their creative output.</p>
         <div class="flex-wrap-center-sm">
-          <a href="/app/" class="btn btn-primary">Start Creating Free</a>
+          <a href="/app/" class="btn btn-primary">Start Creating</a>
           <router-link to="/contact" class="btn btn-outline" style="border-color: rgba(255,255,255,0.3); color: white;">Contact Sales</router-link>
         </div>
       </div>

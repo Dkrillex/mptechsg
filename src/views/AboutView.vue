@@ -93,7 +93,7 @@ const models = [
       <div class="section-header" v-fade-up>
         <span class="section-label">Under the Hood</span>
         <h2 class="section-title">Powered by Frontier Models</h2>
-        <p class="section-desc">Gravitex AI orchestrates the world's leading foundation models — including Google's Gemini, Nano Banana Pro and Veo — so you always create with the best model for the job.</p>
+        <p class="section-desc">MPTECH AI orchestrates the world's leading foundation models — including Google's Gemini, Nano Banana Pro and Veo — so you always create with the best model for the job.</p>
       </div>
 
       <div class="features-grid">

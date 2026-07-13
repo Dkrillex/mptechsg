@@ -20,7 +20,7 @@ const year = new Date().getFullYear()
         <div class="footer-brand">
           <router-link to="/" class="nav-logo">
             <span class="logo-icon">M</span>
-            mptechsg
+            MPTECH
           </router-link>
           <p>Empowering the world's most innovative brands with cutting-edge AI-generated content technology. Based in Singapore, serving clients globally.</p>
           <div class="footer-social">

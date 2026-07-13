@@ -1,7 +1,7 @@
-# MPTECHSG — Gravitex AI Studio
+# MPTECHSG — MPTECH AI Studio
 
 > 全能型 AIGC 创作平台官网 + 产品工作室。
-> Marketing site built with **Vue 3 + Vite + Vue Router**, bundled together with the **Gravitex AI Studio** product (React + Vite + Tailwind) served under `/app/`.
+> Marketing site built with **Vue 3 + Vite + Vue Router**, bundled together with the **MPTECH AI Studio** product (React + Vite + Tailwind) served under `/app/`.
 
 ---
 
@@ -13,7 +13,7 @@ mptechsg-website/
 ├── package.json               # Vue 3 + vue-router 依赖
 ├── vite.config.js
 ├── public/
-│   └── app/                   # 已构建的 Gravitex AI 产品（静态托管于 /app/）
+│   └── app/                   # 已构建的 MPTECH AI 产品（静态托管于 /app/）
 ├── src/
 │   ├── main.js                # 入口，注册全局指令
 │   ├── App.vue                # 根组件（导航 + 路由出口 + 页脚）
@@ -22,7 +22,7 @@ mptechsg-website/
 │   ├── directives/            # v-fade-up / v-count-up 自定义指令
 │   ├── components/            # TheNavbar / TheFooter
 │   └── views/                 # Home / About / Services / Contact
-└── aigc-mptech/                # MpTech AI 产品源码（React），构建后输出到 public/app
+└── aigc-mptech/                # MPTECH AI 产品源码（React），构建后输出到 public/app
 ```
 
 官网（营销站）与产品（创作工作室）合并为**同一次部署**：官网负责品牌与转化，用户点击 **Get Started / Launch Studio** 后进入 `/app/` 直接开始创作。
@@ -56,9 +56,9 @@ rm -rf public/app && cp -R aigc-mptech/dist public/app
 
 ---
 
-## 三、产品功能（Gravitex AI Studio）
+## 三、产品功能（MPTECH AI Studio）
 
-Gravitex AI 是一款**多模态一体化 AIGC 创作工作室**，在浏览器中即可完成从灵感到成品的全流程创作。左侧导航在以下模块间无缝切换：
+MPTECH AI 是一款**多模态一体化 AIGC 创作工作室**，在浏览器中即可完成从灵感到成品的全流程创作。左侧导航在以下模块间无缝切换：
 
 ### 1. 🎨 AI 图像生成（Image）
 - **300K+ 社区模型**：Flux Dev/Schnell、SDXL Base、Juggernaut XL、Nano Banana Pro、DreamShaper XL、Anything V5 等，按写实 / 动漫 / 插画 / SDXL / Flux 分类。
@@ -69,7 +69,7 @@ Gravitex AI 是一款**多模态一体化 AIGC 创作工作室**，在浏览器�
 - **批量生成**：数量、宽高比、画质档位。
 
 ### 2. 🎬 AI 视频生成（Video）
-- 模型：**Gravitex Ultra / Depth / Lite**、Wan AI、Kling、Vidu。
+- 模型：**MPTECH Ultra / Depth / Lite**、Wan AI、Kling、Vidu。
 - 文生视频 & 图生视频（首帧 / 尾帧控制）。
 - 时长 3s / 5s / 10s，分辨率 720p / 1080p / **4K**，标准 / 品质双模式。
 - 按「算力」计费，结果支持下载与分享。

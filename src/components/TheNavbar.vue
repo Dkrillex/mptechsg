@@ -26,7 +26,7 @@ onUnmounted(() => {
     <div class="container">
       <router-link to="/" class="nav-logo" @click="closeMenu">
         <span class="logo-icon">M</span>
-        mptechsg
+        MPTECH
       </router-link>
       <div class="nav-links" :class="{ open: menuOpen }">
         <router-link to="/" @click="closeMenu">Home</router-link>

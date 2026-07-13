@@ -6,9 +6,9 @@ import {
 } from 'lucide-react';
 
 const videoModels = [
-  { id: 'gravitex-ultra', name: 'MpTech Ultra', desc: 'Highest quality, cinematic results' },
-  { id: 'gravitex-depth', name: 'MpTech Depth', desc: 'Depth-aware, 3D effects' },
-  { id: 'gravitex-lite', name: 'MpTech Lite', desc: 'Fast generation, lightweight' },
+  { id: 'mptech-ultra', name: 'MPTECH Ultra', desc: 'Highest quality, cinematic results' },
+  { id: 'mptech-depth', name: 'MPTECH Depth', desc: 'Depth-aware, 3D effects' },
+  { id: 'mptech-lite', name: 'MPTECH Lite', desc: 'Fast generation, lightweight' },
   { id: 'wan-ai', name: 'Wan AI', desc: 'Open-source video model' },
   { id: 'kling', name: 'Kling AI', desc: 'High-quality video' },
   { id: 'vidu', name: 'Vidu', desc: 'Creative video generation' },

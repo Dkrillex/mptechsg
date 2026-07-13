@@ -1,7 +1,7 @@
 <script setup>
 const services = [
   { num: '01', title: 'AI Image Generation', text: 'Text-to-image and image-to-image with 300K+ community models — Flux Dev/Schnell, SDXL, Juggernaut XL, Nano Banana Pro and more. Full control over LoRA, samplers, CFG scale, steps, seed, VAE, upscaling and face repair.', tags: ['Text-to-Image', 'LoRA & ControlNet', 'HD Upscaling'] },
-  { num: '02', title: 'AI Video Studio', text: 'Generate cinematic video from a prompt or first/last frame. Choose Gravitex Ultra, Depth, Lite, Wan AI, Kling or Vidu — with 3–10s clips, up to 4K resolution and standard or quality modes.', tags: ['Text/Image-to-Video', 'Up to 4K', 'Keyframe Control'] },
+  { num: '02', title: 'AI Video Studio', text: 'Generate cinematic video from a prompt or first/last frame. Choose MPTECH Ultra, Depth, Lite, Wan AI, Kling or Vidu — with 3–10s clips, up to 4K resolution and standard or quality modes.', tags: ['Text/Image-to-Video', 'Up to 4K', 'Keyframe Control'] },
   { num: '03', title: 'AI Apps', text: 'A gallery of one-click creative tools: face swap, AI filters, background removal, image enhancement, line-art coloring, outpainting, virtual makeup, style transfer, object erase, anime-fication and old-photo restoration.', tags: ['Face Swap', 'Background Removal', 'Photo Restore'] },
   { num: '04', title: 'AI Agent (Creative Copilot)', text: 'A conversational assistant that writes and optimizes prompts, recommends the right model and parameters, and guides you through image, video and effects workflows in natural language.', tags: ['Prompt Optimization', 'Model Advisor', 'Chat Assistant'] },
   { num: '05', title: 'AI Characters', text: 'Chat and roleplay with lifelike AI characters across anime, gaming, film and original IP — or publish your own. A social, community-driven layer built on top of generation.', tags: ['Roleplay Chat', 'Custom Personas', 'Community'] },
@@ -30,16 +30,16 @@ const plans = [
     name: 'Starter',
     tagline: 'For individuals & small teams',
     price: '$0',
-    priceNote: 'Free forever',
+    priceNote: 'Forever',
     featured: false,
     features: [
-      { ok: true, text: 'Daily free credits' },
+      { ok: true, text: 'Daily credits' },
       { ok: true, text: 'Image, video & audio generation' },
       { ok: true, text: 'Access to 300K+ community models' },
       { ok: false, text: 'Commercial license' },
       { ok: false, text: 'LoRA training & API access' },
     ],
-    ctaText: 'Get Started Free',
+    ctaText: 'Get Started',
     ctaClass: 'btn-outline',
     launch: true,
   },
@@ -56,7 +56,7 @@ const plans = [
       { ok: true, text: 'LoRA training & ComfyUI workflows' },
       { ok: false, text: 'Dedicated infrastructure & SSO' },
     ],
-    ctaText: 'Start Free Trial',
+    ctaText: 'Start Trial',
     ctaClass: 'btn-accent',
     launch: true,
   },
@@ -84,11 +84,11 @@ const plans = [
   <!-- PAGE HERO -->
   <section class="page-hero">
     <div class="container">
-      <span class="section-label" v-fade-up>Gravitex AI — The Studio</span>
+      <span class="section-label" v-fade-up>MPTECH AI — The Studio</span>
       <h1 v-fade-up>One AI Studio for<br>Image, Video, Audio & More</h1>
-      <p v-fade-up>Gravitex AI gives you everything you need to create with AI in a single workspace — powered by 300K+ models. No installs, no setup. Start free in your browser.</p>
+      <p v-fade-up>MPTECH AI gives you everything you need to create with AI in a single workspace — powered by 300K+ models. No installs, no setup. Start in your browser.</p>
       <div class="hero-actions" style="justify-content: center; margin-top: var(--space-lg);" v-fade-up>
-        <a href="/app/" class="btn btn-accent">Launch Studio — Free →</a>
+        <a href="/app/" class="btn btn-accent">Launch Studio →</a>
       </div>
     </div>
   </section>
@@ -121,7 +121,7 @@ const plans = [
       <div class="section-header" v-fade-up>
         <span class="section-label">How It Works</span>
         <h2 class="section-title">The AIGC Creation Pipeline</h2>
-        <p class="section-desc">From a single idea to a finished, publish-ready asset — here's how content flows through Gravitex AI.</p>
+        <p class="section-desc">From a single idea to a finished, publish-ready asset — here's how content flows through MPTECH AI.</p>
       </div>
 
       <div class="pipeline-wrap" v-fade-up>
@@ -251,7 +251,7 @@ const plans = [
       <div class="section-header" v-fade-up>
         <span class="section-label">Pricing</span>
         <h2 class="section-title">Flexible Plans for Every Stage</h2>
-        <p class="section-desc">Start free, scale as you grow. Enterprise plans include dedicated support and custom model training.</p>
+        <p class="section-desc">Start today, scale as you grow. Enterprise plans include dedicated support and custom model training.</p>
       </div>
 
       <div class="pricing-grid-3">

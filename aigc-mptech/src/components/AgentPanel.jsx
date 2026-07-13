@@ -21,7 +21,7 @@ export default function AgentPanel() {
     {
       id: 1,
       role: 'assistant',
-      content: 'Hello! I\'m the MpTech AI Assistant 🎨\n\nI can help you:\n- Generate and optimize prompts\n- Recommend models and parameters\n- Answer AI art questions\n- Create effects and creative content\n\nWhat would you like to create?',
+      content: 'Hello! I\'m the MPTECH AI Assistant 🎨\n\nI can help you:\n- Generate and optimize prompts\n- Recommend models and parameters\n- Answer AI art questions\n- Create effects and creative content\n\nWhat would you like to create?',
     },
   ]);
   const messagesEndRef = useRef(null);
@@ -41,7 +41,7 @@ export default function AgentPanel() {
       const responses = {
         general: `Let me help you with that.\n\nRegarding "${msg}", here's what I suggest:\n\n1. **Choose the right model** - Based on your needs, I recommend Nano Banana Pro or DreamShaper XL\n2. **Optimize your prompt** - Add quality tags like "masterpiece, best quality, highly detailed"\n3. **Adjust parameters** - Set CFG Scale to 7-8, steps to 25-30 for best results\n\nWould you like me to generate a specific prompt?`,
         'image-video': `For image/video creation "${msg}":\n\n**Recommended settings:**\n- Model: Juggernaut XL v9\n- Sampler: DPM++ 2M Karras\n- Steps: 30\n- CFG Scale: 7.5\n\n**Optimized prompt:**\n\`${msg}, masterpiece, best quality, cinematic lighting, detailed background, 8k uhd\`\n\nClick copy to use in the creation panel.`,
-        effects: `For effects creation "${msg}":\n\nTry these approaches:\n1. **Motion control** - Use MpTech Depth model for depth effects\n2. **Style transfer** - Combine with LoRA for unique visual styles\n3. **Transitions** - Use keyframe control for smooth scene transitions\n\nWould you like me to explain any of these in detail?`,
+        effects: `For effects creation "${msg}":\n\nTry these approaches:\n1. **Motion control** - Use MPTECH Depth model for depth effects\n2. **Style transfer** - Combine with LoRA for unique visual styles\n3. **Transitions** - Use keyframe control for smooth scene transitions\n\nWould you like me to explain any of these in detail?`,
       };
       setMessages((prev) => [...prev, {
         id: Date.now(),
@@ -66,7 +66,7 @@ export default function AgentPanel() {
             <Bot size={16} className="text-white" />
           </div>
           <div>
-            <h1 className="text-sm font-semibold text-text-primary">MpTech Agent</h1>
+            <h1 className="text-sm font-semibold text-text-primary">MPTECH Agent</h1>
             <span className="text-[10px] text-success">● Online</span>
           </div>
         </div>
