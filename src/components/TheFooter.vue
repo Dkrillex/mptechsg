@@ -23,11 +23,6 @@ const year = new Date().getFullYear()
             MPTECH
           </router-link>
           <p>Empowering the world's most innovative brands with cutting-edge AI-generated content technology. Based in Singapore, serving clients globally.</p>
-          <div class="footer-social">
-            <a href="https://www.linkedin.com/company/mptechsg" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn">in</a>
-            <a href="https://twitter.com/mptechsg" target="_blank" rel="noopener noreferrer" aria-label="Twitter">𝕏</a>
-            <a href="https://github.com/mptechsg" target="_blank" rel="noopener noreferrer" aria-label="GitHub">gh</a>
-          </div>
         </div>
         <div class="footer-column">
           <h4>Navigation</h4>
@@ -38,7 +33,7 @@ const year = new Date().getFullYear()
         </div>
         <div class="footer-column">
           <h4>Product</h4>
-          <a href="/app/">Launch Studio</a>
+          <router-link to="/app">Launch Studio</router-link>
           <router-link to="/services">Image Generation</router-link>
           <router-link to="/services">Video Studio</router-link>
           <router-link to="/services">Pricing</router-link>

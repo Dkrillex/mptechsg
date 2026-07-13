@@ -88,7 +88,7 @@ const plans = [
       <h1 v-fade-up>One AI Studio for<br>Image, Video, Audio & More</h1>
       <p v-fade-up>MPTECH AI gives you everything you need to create with AI in a single workspace — powered by 300K+ models. No installs, no setup. Start in your browser.</p>
       <div class="hero-actions" style="justify-content: center; margin-top: var(--space-lg);" v-fade-up>
-        <a href="/app/" class="btn btn-accent">Launch Studio →</a>
+        <router-link to="/app" class="btn btn-accent">Launch Studio →</router-link>
       </div>
     </div>
   </section>
@@ -278,7 +278,7 @@ const plans = [
               <span :style="feat.ok ? 'color: #22c55e;' : 'color: var(--color-text-muted);'">{{ feat.ok ? '✓' : '✗' }}</span> {{ feat.text }}
             </li>
           </ul>
-          <a v-if="plan.launch" href="/app/" class="btn" :class="plan.ctaClass" style="width: 100%; justify-content: center;">{{ plan.ctaText }}</a>
+          <router-link v-if="plan.launch" to="/app" class="btn" :class="plan.ctaClass" style="width: 100%; justify-content: center;">{{ plan.ctaText }}</router-link>
           <router-link v-else to="/contact" class="btn" :class="plan.ctaClass" style="width: 100%; justify-content: center;">{{ plan.ctaText }}</router-link>
         </div>
       </div>

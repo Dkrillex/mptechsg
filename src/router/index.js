@@ -44,6 +44,16 @@ const routes = [
     },
   },
   {
+    path: '/app',
+    name: 'studio',
+    component: () => import('@/views/StudioView.vue'),
+    meta: {
+      embed: true,
+      title: 'MPTECH AI Studio',
+      description: 'Create with MPTECH AI — image, video, audio and more in one studio.',
+    },
+  },
+  {
     path: '/privacy',
     name: 'privacy',
     component: () => import('@/views/LegalView.vue'),

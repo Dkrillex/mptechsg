@@ -62,7 +62,7 @@ const steps = [
           characters and more from a single workspace, powered by 300K+ models. No installs. Start in seconds.
         </p>
         <div class="hero-actions">
-          <a href="/app/" class="btn btn-accent">Launch Studio →</a>
+          <router-link to="/app" class="btn btn-accent">Launch Studio →</router-link>
           <router-link to="/services" class="btn btn-outline">Explore Features</router-link>
         </div>
       </div>
@@ -146,7 +146,7 @@ const steps = [
         <h2>Ready to Transform Your Content Strategy?</h2>
         <p>Join hundreds of forward-thinking companies already using MPTECHSG to scale their creative output.</p>
         <div class="flex-wrap-center-sm">
-          <a href="/app/" class="btn btn-primary">Start Creating</a>
+          <router-link to="/app" class="btn btn-primary">Start Creating</router-link>
           <router-link to="/contact" class="btn btn-outline" style="border-color: rgba(255,255,255,0.3); color: white;">Contact Sales</router-link>
         </div>
       </div>

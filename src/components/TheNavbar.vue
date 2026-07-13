@@ -33,7 +33,7 @@ onUnmounted(() => {
         <router-link to="/about" @click="closeMenu">About</router-link>
         <router-link to="/services" @click="closeMenu">Services</router-link>
         <router-link to="/contact" @click="closeMenu">Contact</router-link>
-        <a href="/app/" class="nav-cta" @click="closeMenu">Get Started</a>
+        <router-link to="/app" class="nav-cta" @click="closeMenu">Get Started</router-link>
       </div>
       <button
         class="nav-toggle"
